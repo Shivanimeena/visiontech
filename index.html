@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Charlie Lux Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  
+  <!-- Header Section -->
+  <header class="top-banner">
+    <p>Sign Up Our Newsletter And Save 10% On Your First Order</p>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+
+
+    <ul class="nav-links">
+
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Shop All</a></li>
+      <li class="dropdown">
+        <a href="#">Collections <i class="fa-solid fa-chevron-down"></i></a>
+        <ul class="dropdown-menu">
+          <li><a href="#">Living Room</a></li>
+          <li><a href="#">Bedroom</a></li>
+          <li><a href="#">Office</a></li>
+        </ul>
+      </li>
+      <li><a href="#">New Arrivals</a></li>
+    </ul>
+       <div class="logo"><img src="./Logo.png" alt="logo"></div>
+    <ul class="nav-icons">
+      <li><a href="#">About Us</a></li>
+      <li><a href="#">Contact</a></li>
+      <li><i class="fa-solid fa-magnifying-glass"></i></li>
+      <li><i class="fa-regular fa-user"></i></li>
+      <li><i class="fa-solid fa-bag-shopping"></i></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Unleash Elegance:<br>Your Home, Your Style</h1>
+      <p>
+        Transform your living space with Charlie Lux Home’s curated collection. 
+        From statement lighting to elegant rugs and wall art, each piece is 
+        designed to bring timeless style and comfort to your home.
+      </p>
+      <button class="shop-btn"><i class="fa-solid fa-bag-shopping"></i> Shop Now</button>
+    </div>
+  </section>
+
+
+
+  <section class="intro-section">
+  <h2>Good Morning!</h2>
+  <p>
+    Welcome to Charlie Lux Home, your destination for exquisite interior design. 
+    From captivating wall art to sumptuous rugs and enchanting lighting, 
+    redefine your space with our carefully curated collection of timeless elegance.
+  </p>
+
+  <div class="collection-grid">
+    <div class="collection-item">
+      <img src="Collection 1.png" alt="Artificial Flowers And Plants">
+      <div class="overlay">
+        <h3>Artificial Flowers And Plants</h3>
+      </div>
+    </div>
+
+    <div class="collection-item">
+      <img src="Collection 2.png" alt="Luxury Vase">
+      <div class="overlay">
+        <h3>Luxury Vase</h3>
+      </div>
+    </div>
+
+    <div class="collection-item">
+      <img src="Collection 3.png" alt="Ginger Jar">
+      <div class="overlay">
+        <h3>Ginger Jar</h3>
+      </div>
+    </div>
+
+    <div class="collection-item">
+      <img src="Collection 4.png" alt="Drinkware">
+      <div class="overlay">
+        <h3>Drinkware</h3>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="new-arrivals">
+  <h2>New Arrivals</h2>
+  <p>Discover the latest in home décor. Fresh, stylish designs to elevate your space with timeless elegance and modern flair.</p>
+
+  <div class="carousel-container">
+    <button class="scroll-btn left" id="scrollLeft">&#10094;</button>
+
+    <div class="carousel" id="carousel">
+      <div class="product-card">
+        <img src="./S0f045e869ca54588bf6e381841fa43a5T.png" alt="">
+        <h4>Lagoonaa Ginger Jar</h4>
+        <p>$31.80</p>
+        <button>Add To Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="./Image.png" alt="">
+        <h4>Lux Ceramic Dinner Tableware</h4>
+        <p>$25.00</p>
+        <button>Choose an option</button>
+      </div>
+
+      <div class="product-card">
+        <img src="./Image (3).png" alt="">
+        <h4>Luxury Abstract Vase</h4>
+        <p>$51.20</p>
+        <button>Choose an option</button>
+      </div>
+
+      <div class="product-card">
+        <img src="Image (1).png" alt="">
+        <h4>Luxurious Silent Wall Clock</h4>
+        <p>$150.00</p>
+        <button>Choose an option</button>
+      </div>
+
+      <div class="product-card">
+        <img src="./Image (2).png" alt="">
+        <h4>Modern European Dining Chairs</h4>
+        <p>$298.28</p>
+        <button>Choose an option</button>
+      </div>
+    </div>
+   
+
+    <button class="scroll-btn right" id="scrollRight">&#10095;</button>
+  </div>
+</section>
+
+
+
+<script>
+  const carousel = document.getElementById('carousel');
+  const scrollLeftBtn = document.getElementById('scrollLeft');
+  const scrollRightBtn = document.getElementById('scrollRight');
+
+  scrollLeftBtn.addEventListener('click', () => {
+    carousel.scrollBy({ left: -300, behavior: 'smooth' });
+  });
+
+  scrollRightBtn.addEventListener('click', () => {
+    carousel.scrollBy({ left: 300, behavior: 'smooth' });
+  });
+</script>
+
+
+
+
+<section class="hot-products">
+  <div class="hot-products-container">
+    <div class="hot-products-image">
+      <img src="Mask group.png" alt="Hot Product">
+    </div>
+    <div class="hot-products-content">
+      <h2>Hot Products</h2>
+      <p>
+        Time is running out, so don’t wait any longer! Get your hands on this elegant
+        and luxurious product of your choice today and add a fabulous touch to the look
+        of your home. Get it now and experience the quality and class that comes with it.
+      </p>
+      <button class="shop-btn">
+        <i class="fas fa-arrow-right"></i> Shop Now
+      </button>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<section class="best-selling-products">
+    <div class="container">
+        <div class="section-header">
+            <h2>Best Selling Products</h2>
+            <p>Shop our customer favorites! These top-rated décor pieces combine style and functionality, perfect for transforming any space effortlessly.</p>
+        </div>
+
+        <div class="products-grid">
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="q.png" alt="High-End Large Floor Vase">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">High-End Large Floor Vase</h3>
+                    <p class="product-price">$184.40</p>
+                    <button class="product-button">Choose an option</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="w.png" alt="Pierced Gold Ginger Jar">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Pierced Gold Ginger Jar</h3>
+                    <p class="product-price">$18.49</p>
+                    <button class="product-button">Choose an option</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="e.png" alt="Romantic Rainbow Glass">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Romantic Rainbow Glass</h3>
+                    <p class="product-price">$21.00</p>
+                    <button class="product-button">Choose an option</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="r.png" alt="Sage Flower Bouquet">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Sage Flower Bouquet</h3>
+                    <p class="product-price">$19.00</p>
+                    <button class="product-button">Choose an option</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="t.png" alt="Vase Decoration Art Light Luxury...">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Vase Decoration Art Light</h3>
+                    <p class="product-price">$69.00</p>
+                    <button class="product-button">Choose an option</button>
+                </div>
+            </div>
+            
+           
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="u.png" alt="Wishing Aladdin Lamp Decoration">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Wishing Aladdin Lamp </h3>
+                    <p class="product-price">$23.13</p>
+                    <button class="product-button">Choose an option</button>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="i.png" alt="Creative Luxury White Petal Ceramic...">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Creative Luxury White </h3>
+                    <p class="product-price">$77.75</p>
+                    <button class="product-button">Choose an option</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="o.png" alt="World Globe Retro Home Decor">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">World Globe Retro Home </h3>
+                    <p class="product-price">$65.32</p>
+                    <button class="product-button">Choose an option</button>
+                </div>
+            </div>
+
+        </div>
+        
+        <div class="load-more-container">
+            <button class="load-more-button">Load More</button>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="customer-reviews-section">
+    <div class="reviews-container">
+        <div class="reviews-header">
+            <h2>Customer Reviews</h2>
+            <p>Hear from our delighted customers who have transformed their homes with Charlie Lux Home's exquisite décor. Real stories, real satisfaction.</p>
+        </div>
+
+        <div class="reviews-slider" id="reviewsSlider">
+            
+            <button class="slider-arrow left-arrow" onclick="moveSlider(-1)">
+                <i class="fas fa-arrow-left"></i>
+            </button>
+            
+            <div class="review-card small-card" onclick="setActiveCard(this)">
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">Charlie Lux Home exceeds expectations! Stunning wall art, exceptional quality. My favorite decor destination.</p>
+                <p class="reviewer-name">Emily Johnson</p>
+                <p class="reviewer-location">Los Angeles, CA</p>
+            </div>
+            
+            <div class="review-card large-card" onclick="setActiveCard(this)">
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">Tableware excellence! Charlie Lux Home's quality and style exceeded my expectations. Highly recommend! Luxury flower vases from Charlie Lux Home are exquisite! Elevate your space with their elegance</p>
+                <p class="reviewer-name">Christopher Wilson</p>
+                <p class="reviewer-location">Los Angeles, CA</p>
+            </div>
+            
+            <div class="review-card small-card" onclick="setActiveCard(this)">
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">Impressive vintage styles, exceeded my expectations. Charlie Lux Home delivers top-notch home décor to perfection.</p>
+                <p class="reviewer-name">Michael Davis</p>
+                <p class="reviewer-location">Los Angeles, CA</p>
+            </div>
+
+            <button class="slider-arrow right-arrow" onclick="moveSlider(1)">
+                <i class="fas fa-arrow-right"></i>
+            </button>
+            
+        </div>
+    </div>
+</section>
+
+
+
+<section class="newsletter-section">
+    <div class="newsletter-container">
+        
+        <div class="newsletter-content">
+            <h2>Subscribe To Our Newsletter</h2>
+            <p>Join the Charlie Lux Home community! Be the first to discover new arrivals, design tips, and special offers to transform your home.</p>
+        </div>
+
+        <div class="newsletter-form-wrapper">
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter Your Email" required>
+                <button type="submit">
+                    <i class="fas fa-arrow-right"></i> Subscribe
+                </button>
+            </form>
+            <p class="privacy-note">We care about your data in our <a href="#">Privacy Policy</a></p>
+        </div>
+    </div>
+</section>
+
+
+<footer class="main-footer">
+    <div class="footer-container">
+        
+        <div class="footer-col brand-info">
+            <div class="footer-logo">
+                <img src="Logo.png" alt="Charlie Lux Home Logo">
+            </div>
+            <p>Charlie Lux Home delivers timeless, elegant décor that enhances comfort and style, transforming spaces into personalized, inviting homes.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col quick-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#">Shop All</a></li>
+                <li><a href="#">Collections</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">FAQ's</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col policies">
+            <h3>Policies</h3>
+            <ul>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Refund Policy</a></li>
+                <li><a href="#">Shipping Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p class="copyright">©Copyright 2024 **Thevisiontech** | All Rights Reserved.</p>
+        <div class="payment-icons">
+            <img src="payment.png" alt="Payment Methods">
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
