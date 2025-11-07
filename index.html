@@ -68,8 +68,8 @@
 
     <!-- Slide 2 -->
     <div class="hero-slide">
-      <img src="main2.png" alt="Stylish Bedroom with Warm Decor" />
-      <div class="hero-content">
+      <img src="./Desktop Banner 2.png" alt="Stylish Bedroom with Warm Decor" />
+      <!-- <div class="hero-content">
         <h2>
           Elevate Every Sip: <br />Luxurious Drinkware Collection
         </h2>
@@ -82,23 +82,13 @@
         <button class="shop-now-btn">
           <i class="fas fa-shopping-bag"></i> Explore Bedroom
         </button>
-      </div>
+      </div> -->
     </div>
 
     <!-- Slide 3 -->
     <div class="hero-slide">
-      <img src="main3.png" alt="Modern Dining Area with Elegant Tableware" />
-      <div class="hero-content">
-        <h2>Raising Homes, <br />Exceeding Expectations</h2>
-        <p>
-          At Charlie Lux Home, we offer more than just décor. Our carefully
-          curated pieces bring elegance, comfort, and style to every corner of
-          your home, elevating spaces beyond your expectations.
-        </p>
-        <button class="shop-now-btn">
-          <i class="fas fa-shopping-bag"></i> View Dining
-        </button>
-      </div>
+      <img src="Desktop Banner 3.png" alt="Modern Dining Area with Elegant Tableware" />
+     
     </div>
   </div>
 
@@ -118,6 +108,7 @@
     position: relative;
     width: 100%;
     overflow: hidden;
+    background-color: #f2ede7;
   }
 
   .slider-wrapper {
@@ -138,7 +129,7 @@
 }
   .hero-slide img {
     width: 100%;
-    height: 100vh;
+    height: 80vh;
     object-fit: cover;
   }
 
@@ -557,53 +548,290 @@
 
 
 <section class="customer-reviews-section">
-    <div class="reviews-container">
-        <div class="reviews-header">
-            <h2>Customer Reviews</h2>
-            <p>Hear from our delighted customers who have transformed their homes with Charlie Lux Home's exquisite décor. Real stories, real satisfaction.</p>
-        </div>
-
-        <div class="reviews-slider" id="reviewsSlider">
-            
-            <button class="slider-arrow left-arrow" onclick="moveSlider(-1)">
-                <i class="fas fa-arrow-left"></i>
-            </button>
-            
-            <div class="review-card small-card" onclick="setActiveCard(this)">
-                <div class="stars">
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                </div>
-                <p class="review-text">Charlie Lux Home exceeds expectations! Stunning wall art, exceptional quality. My favorite decor destination.</p>
-                <p class="reviewer-name">Emily Johnson</p>
-                <p class="reviewer-location">Los Angeles, CA</p>
-            </div>
-            
-            <div class="review-card large-card" onclick="setActiveCard(this)">
-                <div class="stars">
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                </div>
-                <p class="review-text">Tableware excellence! Charlie Lux Home's quality and style exceeded my expectations. Highly recommend! Luxury flower vases from Charlie Lux Home are exquisite! Elevate your space with their elegance</p>
-                <p class="reviewer-name">Christopher Wilson</p>
-                <p class="reviewer-location">Los Angeles, CA</p>
-            </div>
-            
-            <div class="review-card small-card" onclick="setActiveCard(this)">
-                <div class="stars">
-                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                </div>
-                <p class="review-text">Impressive vintage styles, exceeded my expectations. Charlie Lux Home delivers top-notch home décor to perfection.</p>
-                <p class="reviewer-name">Michael Davis</p>
-                <p class="reviewer-location">Los Angeles, CA</p>
-            </div>
-
-            <button class="slider-arrow right-arrow" onclick="moveSlider(1)">
-                <i class="fas fa-arrow-right"></i>
-            </button>
-            
-        </div>
+  <div class="reviews-container">
+    <div class="reviews-header">
+      <h2>Customer Reviews</h2>
+      <p>
+        Hear from our delighted customers who have transformed their homes with
+        Charlie Lux Home's exquisite décor. Real stories, real satisfaction.
+      </p>
     </div>
+
+    <div class="reviews-slider-wrapper">
+      <button class="slider-arrow left-arrow" id="prevReview">
+        <i class="fas fa-arrow-left"></i>
+      </button>
+
+      <div class="reviews-slider" id="reviewsSlider">
+        <div class="review-card">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i>
+          </div>
+          <p class="review-text">
+            Charlie Lux Home exceeds expectations! Stunning wall art, exceptional
+            quality. My favorite decor destination.
+          </p>
+          <p class="reviewer-name">Emily Johnson</p>
+          <p class="reviewer-location">Los Angeles, CA</p>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i>
+          </div>
+          <p class="review-text">
+            Tableware excellence! Charlie Lux Home's quality and style exceeded
+            my expectations. Highly recommend! Luxury flower vases from Charlie
+            Lux Home are exquisite! Elevate your space with their elegance.
+          </p>
+          <p class="reviewer-name">Christopher Wilson</p>
+          <p class="reviewer-location">New York, NY</p>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i><i class="fas fa-star"></i
+            ><i class="fas fa-star"></i>
+          </div>
+          <p class="review-text">
+            Impressive vintage styles, exceeded my expectations. Charlie Lux Home
+            delivers top-notch home décor to perfection.
+          </p>
+          <p class="reviewer-name">Michael Davis</p>
+          <p class="reviewer-location">Chicago, IL</p>
+        </div>
+      </div>
+
+      <button class="slider-arrow right-arrow" id="nextReview">
+        <i class="fas fa-arrow-right"></i>
+      </button>
+    </div>
+  </div>
 </section>
 
+<style>
+  .customer-reviews-section {
+    background: #fafafa;
+    padding: 80px 20px;
+    text-align: center;
+  }
+
+  .reviews-header h2 {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 10px;
+  }
+
+  .reviews-header p {
+    color: #666;
+    font-size: 15px;
+    max-width: 600px;
+    margin: 0 auto 40px;
+  }
+
+  .reviews-slider-wrapper {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+    overflow: hidden;
+    padding: 0 50px;
+    box-sizing: border-box;
+  }
+
+  .reviews-slider {
+    display: flex;
+    transition: transform 0.6s ease-in-out;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  .review-card {
+    min-width: 350px;
+    max-width: 450px;
+    width: 100%;
+    margin: 0 15px;
+    flex-shrink: 0;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    padding: 40px 30px;
+    transform: scale(0.85);
+    opacity: 0.6;
+    transition: transform 0.6s ease-in-out, opacity 0.6s ease-in-out, box-shadow 0.6s ease-in-out;
+  }
+
+  .review-card.active {
+    transform: scale(1);
+    opacity: 1;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+  }
+
+  .stars {
+    color: #f5b50a;
+    margin-bottom: 15px;
+  }
+
+  .review-text {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 15px;
+  }
+
+  .reviewer-name {
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 5px;
+  }
+
+  .reviewer-location {
+    font-size: 13px;
+    color: #888;
+  }
+
+  .slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.6);
+    border: none;
+    color: #fff;
+    padding: 12px 15px;
+    cursor: pointer;
+    border-radius: 50%;
+    font-size: 18px;
+    z-index: 10;
+  }
+
+  .left-arrow {
+    left: 15px;
+  }
+
+  .right-arrow {
+    right: 15px;
+  }
+
+  .slider-arrow:hover {
+    background: rgba(0, 0, 0, 0.8);
+  }
+
+  @media (max-width: 768px) {
+    .reviews-slider-wrapper {
+      padding: 0 20px;
+    }
+    .review-card {
+      min-width: 280px;
+      margin: 0 10px;
+      transform: scale(0.9);
+      opacity: 0.8;
+    }
+    .review-card.active {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .reviews-slider-wrapper {
+      padding: 0;
+    }
+    .review-card {
+      min-width: 90%;
+      margin: 0 5px;
+    }
+    .slider-arrow {
+      padding: 8px 10px;
+      font-size: 14px;
+    }
+    .review-card:not(.active) {
+      display: none;
+    }
+    .reviews-slider {
+      justify-content: center;
+    }
+  }
+</style>
+
+<script>
+  const reviewsSlider = document.getElementById("reviewsSlider");
+  const reviewCards = document.querySelectorAll(".review-card");
+  const totalReviews = reviewCards.length;
+  let currentIndex = 0;
+  let autoSlider;
+
+  function getCardOffset(index) {
+    const card = reviewCards[index];
+    if (!card) return 0;
+
+    const cardWidth = card.offsetWidth;
+    const margin = parseFloat(getComputedStyle(card).marginLeft) + parseFloat(getComputedStyle(card).marginRight);
+    
+
+    let offset = 0;
+    for (let i = 0; i < index; i++) {
+        offset += reviewCards[i].offsetWidth + parseFloat(getComputedStyle(reviewCards[i]).marginLeft) + parseFloat(getComputedStyle(reviewCards[i]).marginRight);
+    }
+    
+    const wrapperWidth = reviewsSlider.parentElement.offsetWidth;
+    const centerOffset = (wrapperWidth / 2) - (cardWidth / 2) - parseFloat(getComputedStyle(reviewsSlider.parentElement).paddingLeft);
+
+    return offset - centerOffset;
+  }
+
+  function updateSlider() {
+    reviewCards.forEach(card => card.classList.remove("active"));
+    
+    const activeIndex = (currentIndex + totalReviews) % totalReviews;
+    reviewCards[activeIndex].classList.add("active");
+
+    const translateValue = getCardOffset(activeIndex);
+    reviewsSlider.style.transform = `translateX(-${translateValue}px)`;
+  }
+
+  function moveSlider(direction) {
+    currentIndex += direction;
+
+    if (currentIndex >= totalReviews) {
+      currentIndex = 0;
+    } else if (currentIndex < 0) {
+      currentIndex = totalReviews - 1;
+    }
+    updateSlider();
+  }
+
+  updateSlider(); 
+
+  document.getElementById("prevReview").addEventListener("click", () => {
+    clearInterval(autoSlide);
+    moveSlider(-1);
+    startAutoSlide();
+  });
+  document.getElementById("nextReview").addEventListener("click", () => {
+    clearInterval(autoSlide);
+    moveSlider(1);
+    startAutoSlide();
+  });
+
+  function startAutoSlide() {
+    clearInterval(autoSlide);
+    autoSlider = setInterval(() => moveSlider(1), 5000);
+  }
+
+  startAutoSlide();
+
+  const reviewsWrapper = document.querySelector(".reviews-slider-wrapper");
+  reviewsWrapper.addEventListener("mouseenter", () => clearInterval(autoSlide));
+  reviewsWrapper.addEventListener("mouseleave", startAutoSlide);
+
+  window.addEventListener('resize', () => {
+    updateSlider();
+  });
+</script>
 
 
 <section class="newsletter-section">
