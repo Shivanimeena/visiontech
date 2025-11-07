@@ -85,162 +85,109 @@ body {
 }
 
 /* -------------------- Hero Section -------------------- */
-.hero {
-  background: url('./main.jpg') center/cover no-repeat;
-  height: 85vh;
-  display: flex;
-  align-items: center;
-  color: #fff;
-  position: relative;
-}
+/* --- Hero Slider Section --- */
 
-.hero::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.35);
-}
 
-.hero-content {
-  position: relative;
-  max-width: 600px;
-  margin-left: 80px;
-  z-index: 1;
-}
 
-.hero-content h1 {
-  font-size: 42px;
-  font-weight: 700;
-  margin-bottom: 20px;
-}
 
-.hero-content p {
-  font-size: 16px;
-  line-height: 1.6;
-  margin-bottom: 25px;
-}
 
-.shop-btn {
-  background-color: #fff;
-  color: #333;
-  padding: 12px 25px;
-  border: none;
-  border-radius: 50px;
-  font-weight: 600;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  transition: 0.3s;
-}
+/* ---------------- Responsive Navbar ---------------- */
 
-.shop-btn:hover {
-  background-color: #6c5ce7;
-  color: #fff;
-}
-
-/* -------------------- Responsive Styles -------------------- */
-
-/* Tablets (≤ 992px) */
-@media (max-width: 992px) {
+/* Tablet view (≤1024px) */
+@media (max-width: 1024px) {
   .navbar {
-    padding: 15px 30px;
+    padding: 12px 30px;
+    flex-wrap: wrap;
+  }
+
+  .logo img {
+    width: 120px;
   }
 
   .nav-links li, .nav-icons li {
     margin: 0 10px;
   }
 
-  .hero {
-    height: 75vh;
+  .nav-links a, .nav-icons a {
+    font-size: 0.95rem;
   }
 
-  .hero-content {
-    margin-left: 40px;
-    max-width: 500px;
-  }
-
-  .hero-content h1 {
-    font-size: 34px;
-  }
-
-  .hero-content p {
-    font-size: 15px;
+  .dropdown-menu {
+    top: 28px;
   }
 }
 
-/* Mobile (≤ 768px) */
+/* Mobile view (≤768px) */
 @media (max-width: 768px) {
   .navbar {
-    flex-wrap: wrap;
-    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
     padding: 10px 20px;
-  }
-
-  .nav-links, .nav-icons {
-    display: none; /* hide links for mobile */
   }
 
   .logo {
-    font-size: 28px;
+    order: -1; /* Move logo to top */
+    margin-bottom: 10px;
   }
 
-  /* Mobile Menu Button */
-  .menu-toggle {
+  .nav-links {
+    flex-direction: column;
+    margin-bottom: 10px;
+  }
+
+  .nav-links li {
+    margin: 6px 0;
+  }
+
+  .nav-icons {
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 5px;
+  }
+
+  .nav-icons li {
+    margin: 0 8px;
+  }
+
+  .dropdown-menu {
+    position: relative;
+    top: 0;
+    left: 0;
+    box-shadow: none;
+    display: none;
+    background: transparent;
+  }
+
+  .dropdown:hover .dropdown-menu {
     display: block;
-    font-size: 24px;
-    cursor: pointer;
   }
 
-  /* Hero section adjustments */
-  .hero {
-    height: auto;
-    padding: 80px 20px;
-    text-align: center;
-  }
-
-  .hero-content {
-    margin: 0 auto;
-    max-width: 90%;
-  }
-
-  .hero-content h1 {
-    font-size: 30px;
-  }
-
-  .hero-content p {
-    font-size: 14px;
-  }
-
-  .shop-btn {
-    font-size: 14px;
-    padding: 10px 20px;
+  .dropdown-menu li a {
+    padding: 5px 0;
   }
 }
 
-/* Extra Small (≤ 480px) */
+/* Small mobile view (≤480px) */
 @media (max-width: 480px) {
-  .top-banner {
-    font-size: 12px;
-    padding: 8px;
+  .navbar {
+    padding: 8px 10px;
   }
 
-  .logo {
-    font-size: 24px;
+  .nav-links a, .nav-icons a {
+    font-size: 0.85rem;
   }
 
-  .hero-content h1 {
-    font-size: 24px;
+  .logo img {
+    width: 100px;
   }
 
-  .hero-content p {
-    font-size: 13px;
-    line-height: 1.4;
+  .nav-links li, .nav-icons li {
+    margin: 4px 6px;
   }
 
-  .shop-btn {
-    font-size: 13px;
-    padding: 8px 18px;
+  .dropdown-menu li a {
+    font-size: 0.85rem;
   }
 }
 
